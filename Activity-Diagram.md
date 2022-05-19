@@ -5,4 +5,4 @@ Activity Diagram
 ***
 
 
-![Activity Diagram](Activity Diagram.jpeg)
+![Activity Diagram](ActivityDiagram.jpeg)
