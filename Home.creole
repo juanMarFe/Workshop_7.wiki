@@ -12,4 +12,4 @@ Julian Roa, Juan Fernando Martínez
 Index
 
 * [[https://github.com/juanMarFe/Workshop_7/wiki/Activity-Diagram|Activity Diagram]]
-* [[https://github.com/juanMarFe/Workshop_7/wiki/Video-de-demonstraci%C3%B3n|Video Demonstación]]
+* [[https://github.com/juanMarFe/Workshop_7/wiki/Video-de-demonstración|Video Demonstación]]
